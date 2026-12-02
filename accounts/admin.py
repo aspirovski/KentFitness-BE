@@ -1,7 +1,8 @@
 from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin
 from django.contrib.auth.forms import UserCreationForm
-from .models import User
+from .models import User, MemberProfile
+
 
 class KentUserCreationForm(UserCreationForm):
     class Meta:
@@ -28,3 +29,9 @@ class KentUserAdmin(UserAdmin):
             "fields": ("email", "first_name", "last_name", "phone", "role", "password1", "password2"),
         }),
     )
+
+@admin.register(MemberProfile) #Register MemberProfile in Admin panel
+class MemberProfileAdmin(admin.ModelAdmin):
+    list_display = ("user", "phase", "workout_type", "height_cm", "weight_kg")
+    list_filter = ("phase", "workout_type")
+    search_fields = ("user__email",)

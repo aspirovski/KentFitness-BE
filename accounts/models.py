@@ -1,5 +1,6 @@
 from django.contrib.auth.models import AbstractUser, BaseUserManager
 from django.db import models
+from django.core.validators import MaxValueValidator, MinValueValidator
 
 class UserManager(BaseUserManager):
     use_in_migrations = True
@@ -13,7 +14,6 @@ class UserManager(BaseUserManager):
         user = self.model(email = email, **extra_fields) # Creates user object
         user.set_password(password)
         user.save(using = self._db)
-
         return user
 
     def create_superuser(self, email, password = None, **extra_fields):
@@ -26,7 +26,6 @@ class UserManager(BaseUserManager):
 class User(AbstractUser):
 
     class Role(models.TextChoices):
-
         MEMBER = "member", "Member"
         GYM = "gym", "Gym"
         TRAINER = "trainer", "Trainer"
@@ -42,6 +41,36 @@ class User(AbstractUser):
     objects = UserManager()
 
     def __str__(self):
-
         return self.email
 
+class MemberProfile(models.Model):
+
+    class Phase(models.TextChoices):
+        CUT = "cut", "Cut"
+        BULK = "bulk", "Bulk"
+        MAINTAIN = "maintain", "Maintain"
+
+    class WorkoutType(models.TextChoices):
+        BODYBUILDING = "bodybuilding", "Bodybuilding"
+        STREET_WORKOUT = "street_workout", "Street Workout"
+        MEDITATION = "meditation", "Meditation"
+
+    user = models.OneToOneField(User, on_delete=models.CASCADE, related_name='member_profile')
+
+    height_cm = models.PositiveSmallIntegerField(
+        null = True, blank = True, validators=[MinValueValidator(50), MaxValueValidator(250)]
+    )
+    weight_kg = models.DecimalField(
+        max_digits = 5, decimal_places = 1, null = True, blank = True,
+        validators=[MinValueValidator(30), MaxValueValidator(400)]
+    )
+    phase = models.CharField(max_length=10, choices=Phase.choices, blank=True)
+    workout_type = models.CharField(max_length=20, choices=WorkoutType.choices, blank=True)
+    
+    target_protein_g = models.PositiveSmallIntegerField(default=0, validators=[MaxValueValidator(1000)])
+    target_carbs_g = models.PositiveSmallIntegerField(default=0, validators=[MaxValueValidator(2000)])
+    target_fat_g = models.PositiveSmallIntegerField(default=0, validators=[MaxValueValidator(1000)])
+    updated_at = models.DateTimeField(auto_now=True)
+
+    def __str__(self):
+        return f"Profile of {self.user.email}"

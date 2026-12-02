@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3a1052d5-21a8-48e9-8b4f-5daac9377639" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/KentAppBackend.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/KentAppBackend.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accounts/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/accounts/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accounts/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/accounts/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accounts/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/accounts/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accounts/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/accounts/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/config/urls.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="c2909bb1-02c5-40a3-8f7e-ed3e3a2eb8e1" value="" />
+    </colors>
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5763292480608482" />
+      <entry key="MS500" value="2.942509323021388" />
+      <entry key="S2" value="6.669560481372355" />
+      <entry key="S5" value="15.050072954061404" />
+      <entry key="S10" value="23.88243307026677" />
+      <entry key="S30" value="42.30279990759957" />
+      <entry key="S60" value="52.98214905610358" />
+      <entry key="M2" value="62.72879262699222" />
+      <entry key="M5" value="80.76178023739203" />
+      <entry key="M10" value="104.34232384219118" />
+      <entry key="M15" value="128.60736711891394" />
+      <entry key="M30" value="205.4298957338434" />
+      <entry key="H1" value="332.0921602097975" />
+      <entry key="H2" value="478.8005438988641" />
+      <entry key="H4" value="601.452732890375" />
+      <entry key="D1" value="747.3455654910289" />
+      <entry key="W1" value="777.7524844400931" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.1152686599810266E-239" />
+      <entry key="S5" value="3.5725557149951604E-96" />
+      <entry key="S10" value="2.6149214112945887E-48" />
+      <entry key="S30" value="2.175846498921037E-16" />
+      <entry key="S60" value="2.084731141958869E-8" />
+      <entry key="M2" value="2.0416037307204263E-4" />
+      <entry key="M5" value="0.05123347018506639" />
+      <entry key="M10" value="0.39136982137064713" />
+      <entry key="M15" value="0.9817022581124158" />
+      <entry key="M30" value="3.5112989870395297" />
+      <entry key="H1" value="8.299476211219346" />
+      <entry key="H2" value="13.881468098923829" />
+      <entry key="H4" value="18.439085614619664" />
+      <entry key="D1" value="23.727368583858134" />
+      <entry key="W1" value="24.813150509247595" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.5200606096905143" />
+      <entry key="MS500" value="2.9191076933066125" />
+      <entry key="S2" value="6.6573141217584455" />
+      <entry key="S5" value="15.03955273548571" />
+      <entry key="S10" value="23.87414167377636" />
+      <entry key="S30" value="42.29771051173265" />
+      <entry key="S60" value="52.97875384179343" />
+      <entry key="M2" value="62.726672536319306" />
+      <entry key="M5" value="80.81088370061474" />
+      <entry key="M10" value="104.73068623794987" />
+      <entry key="M15" value="129.58437944867273" />
+      <entry key="M30" value="208.9314991203601" />
+      <entry key="H1" value="340.37846398792556" />
+      <entry key="H2" value="492.66993377180233" />
+      <entry key="H4" value="619.8833545440049" />
+      <entry key="D1" value="771.0710277270229" />
+      <entry key="W1" value="802.5653476379435" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: true
+}</component>
+  <component name="ProjectId" id="3MDGmG3v6Q3LiASsSNEVhSIouLi" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;sqlite&quot;
+    ]
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="KentAppBackend" type="Python.DjangoServer" factoryName="Django server">
+      <module name="KentAppBackend" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3a1052d5-21a8-48e9-8b4f-5daac9377639" name="Changes" comment="" />
+      <created>1794877883414</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794877883414</updated>
+      <workItem from="1794877885565" duration="800000" />
+      <workItem from="1794998952619" duration="10893000" />
+      <workItem from="1795474547886" duration="151000" />
+      <workItem from="1795479001623" duration="616000" />
+      <workItem from="1795515530121" duration="3556000" />
+      <workItem from="1796051537515" duration="68000" />
+      <workItem from="1796051667664" duration="558000" />
+      <workItem from="1796169364084" duration="1878000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

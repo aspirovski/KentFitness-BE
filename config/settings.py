@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-c122c1!t50)ub+bdx(bkj$!bd8(vb-c(nlxe+nozw&&@^(v-^d
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", "10.0.2.2", "192.168.1.58"]
 
 
 # Application definition
@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'rest_framework', #Django REST framework
-    'accounts' #Load custom accounts app
+    'accounts', #Load custom accounts app
+    'rest_framework_simplejwt.token_blacklist', #Django keep track of refresh tokens invalidated
 ]
 
 MIDDLEWARE = [
@@ -130,3 +131,26 @@ MAILERS = {
 }
 
 AUTH_USER_MODEL = 'accounts.User' #Use User model instead of Django's default User model
+
+from datetime import timedelta #Duration of time
+
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': (
+        'rest_framework_simplejwt.authentication.JWTAuthentication', #What the KentApp uses IRL
+        'rest_framework.authentication.SessionAuthentication', #Test API endpoints
+    ),
+    'DEFAULT_PERMISSION_CLASSES': (
+        'rest_framework.permissions.IsAuthenticated', #Every API endpoint requires authenticated user by default
+    ),
+    "COERCE_DECIMAL_TO_STRING": False,
+}
+
+SIMPLE_JWT = {
+
+    "ACCESS_TOKEN_LIFETIME": timedelta(minutes = 30),
+    "REFRESH_TOKEN_LIFETIME": timedelta(days = 30),
+    "ROTATE_REFRESH_TOKENS": True,
+    "BLACKLIST_AFTER_ROTATION": True,
+    "UPDATE_LAST_LOGIN": True,
+
+}
